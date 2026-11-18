@@ -34,6 +34,13 @@ func _ready() -> void:
 		var shader_mat := burst.draw_pass_1.surface_get_material(0).duplicate() as ShaderMaterial
 		var std := shader_mat.next_pass.duplicate() as StandardMaterial3D
 
+		var l: OmniLight3D = burst.get_node("light")
+		var base_energy := l.light_energy
+		var curve := ((burst.process_material as ParticleProcessMaterial).scale_curve as CurveTexture).curve
+		var duration := burst.lifetime / burst.speed_scale
+		l.create_tween().tween_method(func(tt: float): l.light_energy = base_energy * curve.sample(tt), 0.0, 1.0, duration)
+		l.light_color = std.albedo_color.lerp(Color.CYAN, remap(player.position.y, 0, 10, 0, 1)) # inverted to cyan bc the pass_1 albedo is subtractive
+
 		std.albedo_color = std.albedo_color.lerp(Color.RED, remap(player.position.y, 0, 10, 0, 1))
 		shader_mat.next_pass = std
 		burst.material_override = shader_mat

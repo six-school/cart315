@@ -36,6 +36,7 @@ disable_ambient_light = true
 disable_fog = true
 disable_specular_occlusion = true
 albedo_color = Color(0, 0.16533318, 0.62, 0.2509804)
+disable_receive_shadows = true
 grow_amount = 4.611
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_0sq6x"]
@@ -54,6 +55,8 @@ ring_segments = 8
 
 [node name="hallparticles" type="GPUParticles3D" unique_id=264002984]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0)
+cast_shadow = 0
+gi_mode = 0
 emitting = false
 amount = 3
 one_shot = true
@@ -63,3 +66,10 @@ fixed_fps = 60
 trail_lifetime = 3.49
 process_material = SubResource("ParticleProcessMaterial_f0702")
 draw_pass_1 = SubResource("TorusMesh_7ighy")
+
+[node name="light" type="OmniLight3D" parent="." unique_id=2073261294]
+light_energy = 0.2
+shadow_enabled = true
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_shadow = 25.0
