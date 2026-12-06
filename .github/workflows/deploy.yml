@@ -23,6 +23,7 @@ jobs:
           - { project: prototype_2_alt, engine: usagi }
           - { project: prototype_3, engine: godot }
           - { project: prototype_4, engine: godot }
+          - { project: prototype_5, engine: usagi }
 
     steps:
       - uses: actions/checkout@v6
