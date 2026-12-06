@@ -1,55 +1,61 @@
-// https://lospec.com/palette-list/ennis-blade-extended-cut
+// https://lospec.com/palette-list/cc-29
 export const COLOR = {
-  /** ![](https://placehold.co/16x16/e2e9bb/e2e9bb.png) #e2e9bb */
-  A_PALE_LIME: 1,
-  /** ![](https://placehold.co/16x16/f4d8b9/f4d8b9.png) #f4d8b9 */
-  B_PEACH: 2,
-  /** ![](https://placehold.co/16x16/ddd3bc/ddd3bc.png) #ddd3bc */
-  C_BONE: 3,
-  /** ![](https://placehold.co/16x16/ecbfb4/ecbfb4.png) #ecbfb4 */
-  D_BLUSH: 4,
-  /** ![](https://placehold.co/16x16/c6c0cb/c6c0cb.png) #c6c0cb */
-  E_LAVENDER: 5,
-  /** ![](https://placehold.co/16x16/babda1/babda1.png) #babda1 */
-  F_SAGE: 6,
-  /** ![](https://placehold.co/16x16/c8aca6/c8aca6.png) #c8aca6 */
-  G_DUSTY_ROSE: 7,
-  /** ![](https://placehold.co/16x16/b7a095/b7a095.png) #b7a095 */
-  H_TAUPE: 8,
-  /** ![](https://placehold.co/16x16/9f98a8/9f98a8.png) #9f98a8 */
-  I_MAUVE: 9,
-  /** ![](https://placehold.co/16x16/898dad/898dad.png) #898dad */
-  J_PERIWINKLE: 10,
-  /** ![](https://placehold.co/16x16/858585/858585.png) #858585 */
-  K_GREY: 11,
-  /** ![](https://placehold.co/16x16/827d61/827d61.png) #827d61 */
-  L_OLIVE: 12,
-  /** ![](https://placehold.co/16x16/737289/737289.png) #737289 */
-  M_SLATE: 13,
-  /** ![](https://placehold.co/16x16/646575/646575.png) #646575 */
-  N_STEEL: 14,
-  /** ![](https://placehold.co/16x16/5d586b/5d586b.png) #5d586b */
-  O_DUSK: 15,
-  /** ![](https://placehold.co/16x16/504e68/504e68.png) #504e68 */
-  P_INDIGO: 16,
-  /** ![](https://placehold.co/16x16/474858/474858.png) #474858 */
-  Q_CHARCOAL: 17,
-  /** ![](https://placehold.co/16x16/3e4349/3e4349.png) #3e4349 */
-  R_GUNMETAL: 18,
-  /** ![](https://placehold.co/16x16/413e3c/413e3c.png) #413e3c */
-  S_UMBER: 19,
-  /** ![](https://placehold.co/16x16/433931/433931.png) #433931 */
-  T_BROWN: 20,
-  /** ![](https://placehold.co/16x16/393839/393839.png) #393839 */
-  U_GRAPHITE: 21,
-  /** ![](https://placehold.co/16x16/2c333c/2c333c.png) #2c333c */
-  V_DEEP_NAVY: 22,
-  /** ![](https://placehold.co/16x16/2f2831/2f2831.png) #2f2831 */
-  W_AUBERGINE: 23,
-  /** ![](https://placehold.co/16x16/2e1b23/2e1b23.png) #2e1b23 */
-  X_PLUM: 24,
-  /** ![](https://placehold.co/16x16/23171f/23171f.png) #23171f */
-  Y_WINE: 25,
-  /** ![](https://placehold.co/16x16/18141c/18141c.png) #18141c */
-  Z_INK: 26,
+  /** ![](https://placehold.co/16x16/f2f0e5/f2f0e5.png) #f2f0e5 */
+  A1_OFF_WHITE: 1,
+  /** ![](https://placehold.co/16x16/b8b5b9/b8b5b9.png) #b8b5b9 */
+  A2_LIGHT_GREY: 2,
+  /** ![](https://placehold.co/16x16/868188/868188.png) #868188 */
+  A3_GREY: 3,
+  /** ![](https://placehold.co/16x16/646365/646365.png) #646365 */
+  A4_DARK_GREY: 4,
+  /** ![](https://placehold.co/16x16/45444f/45444f.png) #45444f */
+  A5_CHARCOAL: 5,
+  /** ![](https://placehold.co/16x16/3a3858/3a3858.png) #3a3858 */
+  B_INDIGO: 6,
+  /** ![](https://placehold.co/16x16/212123/212123.png) #212123 */
+  C_BLACK: 7,
+  /** ![](https://placehold.co/16x16/352b42/352b42.png) #352b42 */
+  D_DEEP_PURPLE: 8,
+  /** ![](https://placehold.co/16x16/43436a/43436a.png) #43436a */
+  E_SLATE_BLUE: 9,
+  /** ![](https://placehold.co/16x16/4b80ca/4b80ca.png) #4b80ca */
+  F_BLUE: 10,
+  /** ![](https://placehold.co/16x16/68c2d3/68c2d3.png) #68c2d3 */
+  G_SKY: 11,
+  /** ![](https://placehold.co/16x16/a2dcc7/a2dcc7.png) #a2dcc7 */
+  H_MINT: 12,
+  /** ![](https://placehold.co/16x16/ede19e/ede19e.png) #ede19e */
+  I_PALE_YELLOW: 13,
+  /** ![](https://placehold.co/16x16/d3a068/d3a068.png) #d3a068 */
+  J_TAN: 14,
+  /** ![](https://placehold.co/16x16/b45252/b45252.png) #b45252 */
+  K_RED: 15,
+  /** ![](https://placehold.co/16x16/6a536e/6a536e.png) #6a536e */
+  L_MAUVE: 16,
+  /** ![](https://placehold.co/16x16/4b4158/4b4158.png) #4b4158 */
+  M_PLUM: 17,
+  /** ![](https://placehold.co/16x16/80493a/80493a.png) #80493a */
+  N_RUST: 18,
+  /** ![](https://placehold.co/16x16/a77b5b/a77b5b.png) #a77b5b */
+  O_CLAY: 19,
+  /** ![](https://placehold.co/16x16/e5ceb4/e5ceb4.png) #e5ceb4 */
+  P_SAND: 20,
+  /** ![](https://placehold.co/16x16/c2d368/c2d368.png) #c2d368 */
+  Q_LIME: 21,
+  /** ![](https://placehold.co/16x16/8ab060/8ab060.png) #8ab060 */
+  R_GREEN: 22,
+  /** ![](https://placehold.co/16x16/567b79/567b79.png) #567b79 */
+  S_TEAL: 23,
+  /** ![](https://placehold.co/16x16/4e584a/4e584a.png) #4e584a */
+  T_MOSS: 24,
+  /** ![](https://placehold.co/16x16/7b7243/7b7243.png) #7b7243 */
+  U_OLIVE: 25,
+  /** ![](https://placehold.co/16x16/b2b47e/b2b47e.png) #b2b47e */
+  V_KHAKI: 26,
+  /** ![](https://placehold.co/16x16/edc8c4/edc8c4.png) #edc8c4 */
+  W_PINK: 27,
+  /** ![](https://placehold.co/16x16/cf8acb/cf8acb.png) #cf8acb */
+  X_ORCHID: 28,
+  /** ![](https://placehold.co/16x16/5f556a/5f556a.png) #5f556a */
+  Y_DUSK: 29,
 };
